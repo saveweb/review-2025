@@ -7,6 +7,7 @@ WTF happened in 2025?
 
 - 2024 年的年终总结见：[saveweb/review-2024](https://github.com/saveweb/review-2024)
 - 2025 年：就是这里！
+- 2026 年的年终总结见：[saveweb/review-2026](https://github.com/saveweb/review-2026)
 
 保持传统，本项目将长期维护（直到2027年初）。
 
